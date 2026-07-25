@@ -1,0 +1,26 @@
+users/ (Collection)
+  ├── {userId} (Document)
+        ├── uid: string
+        ├── name: string
+        ├── year: number (1-6)
+        ├── xp: number
+        ├── level: number
+        ├── streakDays: number
+        ├── badges: array [ "star_starter", "hafiz_vocab" ]
+        └── completedLessons: array [ "t1_harkat_1", "t4_aliflam_1" ]
+
+dictionary/ (Collection)
+  ├── {wordId} (Document)
+        ├── category: string ("makanan", "haiwan", "kedudukan")
+        ├── arabic: string ("طَعَامٌ")
+        ├── malay: string ("Makanan")
+        ├── audioUrl: string
+        └── imageUrl: string
+
+quizzes/ (Collection)
+  ├── {quizId} (Document)
+        ├── targetYear: number (1-6)
+        ├── type: string ("harakat", "cerakin", "sambung", "pilih_gambar")
+        ├── questionText: string
+        ├── options: array
+        └── correctAnswer: string
